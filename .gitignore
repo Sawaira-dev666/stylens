@@ -1,0 +1,12 @@
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.local
+*.db
+backend/weights/*.pt
+backend/models/
+runs/
+data/

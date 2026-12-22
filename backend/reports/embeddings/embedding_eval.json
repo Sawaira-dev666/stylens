@@ -1,0 +1,694 @@
+{
+  "dataset": "Fashionpedia official validation split, seeded random sample of garments",
+  "n_garments": 3000,
+  "n_classes": 27,
+  "class_counts": {
+    "pants": 239,
+    "top, t-shirt, sweatshirt": 327,
+    "shoe": 946,
+    "jacket": 139,
+    "dress": 379,
+    "belt": 87,
+    "bag, wallet": 159,
+    "jumpsuit": 17,
+    "skirt": 104,
+    "shirt, blouse": 72,
+    "hat": 49,
+    "shorts": 66,
+    "scarf": 33,
+    "headband, head covering, hair accessory": 53,
+    "sweater": 13,
+    "coat": 73,
+    "glove": 22,
+    "glasses": 61,
+    "sock": 27,
+    "watch": 17,
+    "tights, stockings": 74,
+    "cape": 4,
+    "vest": 14,
+    "leg warmer": 12,
+    "cardigan": 8,
+    "tie": 2,
+    "umbrella": 3
+  },
+  "seed": 42,
+  "min_box_px": 32,
+  "crop_padding": 0.05,
+  "relevance": "a returned garment is relevant when it has the same Fashionpedia category as the query",
+  "skipped": {
+    "box_smaller_than_32px": 349
+  },
+  "models": [
+    {
+      "key": "openclip_laion2b",
+      "display": "OpenCLIP ViT-B/32 (LAION-2B)",
+      "kind": "pretrained",
+      "deep_learning": true,
+      "model_info": {
+        "model": "ViT-B-32",
+        "pretrained": "laion2b_s34b_b79k",
+        "device": "cpu",
+        "torch": "2.15.0+cpu",
+        "image_tower_parameters": 87849216,
+        "load_seconds": 4.3
+      },
+      "embed_ms_per_image_batched": 89.05,
+      "embed_batch1": {
+        "median_ms": 109.0,
+        "mean_ms": 111.4,
+        "p95_ms": 139.9,
+        "n": 50
+      },
+      "dim": 512,
+      "metrics": {
+        "n_items": 3000,
+        "n_queries": 3000,
+        "n_queries_without_relevant_item": 0,
+        "ks": [
+          1,
+          5,
+          10
+        ],
+        "MRR": 0.7951414406294551,
+        "P@1": 0.7036666666666667,
+        "R@1": 0.004466583051283037,
+        "MAP@1": 0.7036666666666667,
+        "NDCG@1": 0.7036666666666667,
+        "P@5": 0.6893333333333334,
+        "R@5": 0.019251490754191535,
+        "MAP@5": 0.6323411111111111,
+        "NDCG@5": 0.693595881572283,
+        "P@10": 0.6721,
+        "R@10": 0.03526486225998999,
+        "MAP@10": 0.5976409656084657,
+        "NDCG@10": 0.6803533144076366,
+        "chance_precision": 0.14397599199733244,
+        "per_class": {
+          "bag, wallet": {
+            "n": 159,
+            "P@10": 0.4773584905660378
+          },
+          "belt": {
+            "n": 87,
+            "P@10": 0.35862068965517246
+          },
+          "cape": {
+            "n": 4,
+            "P@10": 0.05
+          },
+          "cardigan": {
+            "n": 8,
+            "P@10": 0.0
+          },
+          "coat": {
+            "n": 73,
+            "P@10": 0.26164383561643834
+          },
+          "dress": {
+            "n": 379,
+            "P@10": 0.725065963060686
+          },
+          "glasses": {
+            "n": 61,
+            "P@10": 0.957377049180328
+          },
+          "glove": {
+            "n": 22,
+            "P@10": 0.1954545454545455
+          },
+          "hat": {
+            "n": 49,
+            "P@10": 0.6857142857142856
+          },
+          "headband, head covering, hair accessory": {
+            "n": 53,
+            "P@10": 0.5509433962264152
+          },
+          "jacket": {
+            "n": 139,
+            "P@10": 0.4223021582733813
+          },
+          "jumpsuit": {
+            "n": 17,
+            "P@10": 0.09411764705882353
+          },
+          "leg warmer": {
+            "n": 12,
+            "P@10": 0.15833333333333335
+          },
+          "pants": {
+            "n": 239,
+            "P@10": 0.7560669456066945
+          },
+          "scarf": {
+            "n": 33,
+            "P@10": 0.18787878787878787
+          },
+          "shirt, blouse": {
+            "n": 72,
+            "P@10": 0.19305555555555556
+          },
+          "shoe": {
+            "n": 946,
+            "P@10": 0.9464059196617337
+          },
+          "shorts": {
+            "n": 66,
+            "P@10": 0.5803030303030303
+          },
+          "skirt": {
+            "n": 104,
+            "P@10": 0.4375
+          },
+          "sock": {
+            "n": 27,
+            "P@10": 0.18518518518518515
+          },
+          "sweater": {
+            "n": 13,
+            "P@10": 0.1
+          },
+          "tie": {
+            "n": 2,
+            "P@10": 0.0
+          },
+          "tights, stockings": {
+            "n": 74,
+            "P@10": 0.741891891891892
+          },
+          "top, t-shirt, sweatshirt": {
+            "n": 327,
+            "P@10": 0.5302752293577981
+          },
+          "umbrella": {
+            "n": 3,
+            "P@10": 0.0
+          },
+          "vest": {
+            "n": 14,
+            "P@10": 0.10714285714285716
+          },
+          "watch": {
+            "n": 17,
+            "P@10": 0.6705882352941177
+          }
+        },
+        "per_class_k": 10
+      },
+      "search": {
+        "median_ms": 0.367,
+        "mean_ms": 0.402,
+        "p95_ms": 0.475,
+        "gallery_size": 3000
+      }
+    },
+    {
+      "key": "clip_openai",
+      "display": "CLIP ViT-B/32 (OpenAI)",
+      "kind": "pretrained",
+      "deep_learning": true,
+      "model_info": {
+        "model": "ViT-B-32",
+        "pretrained": "openai",
+        "device": "cpu",
+        "torch": "2.15.0+cpu",
+        "image_tower_parameters": 87849216,
+        "load_seconds": 3.7
+      },
+      "embed_ms_per_image_batched": 84.66,
+      "embed_batch1": {
+        "median_ms": 81.8,
+        "mean_ms": 84.3,
+        "p95_ms": 101.1,
+        "n": 50
+      },
+      "dim": 512,
+      "metrics": {
+        "n_items": 3000,
+        "n_queries": 3000,
+        "n_queries_without_relevant_item": 0,
+        "ks": [
+          1,
+          5,
+          10
+        ],
+        "MRR": 0.7259215738294893,
+        "P@1": 0.6286666666666667,
+        "R@1": 0.0036059878218000297,
+        "MAP@1": 0.6286666666666667,
+        "NDCG@1": 0.6286666666666667,
+        "P@5": 0.5968666666666667,
+        "R@5": 0.014942745811269217,
+        "MAP@5": 0.5380044444444444,
+        "NDCG@5": 0.604031981787142,
+        "P@10": 0.5747,
+        "R@10": 0.02659845596610587,
+        "MAP@10": 0.4990858377425044,
+        "NDCG@10": 0.5862233594800834,
+        "chance_precision": 0.14397599199733244,
+        "per_class": {
+          "bag, wallet": {
+            "n": 159,
+            "P@10": 0.3704402515723271
+          },
+          "belt": {
+            "n": 87,
+            "P@10": 0.29540229885057473
+          },
+          "cape": {
+            "n": 4,
+            "P@10": 0.025
+          },
+          "cardigan": {
+            "n": 8,
+            "P@10": 0.0
+          },
+          "coat": {
+            "n": 73,
+            "P@10": 0.2041095890410959
+          },
+          "dress": {
+            "n": 379,
+            "P@10": 0.6548812664907652
+          },
+          "glasses": {
+            "n": 61,
+            "P@10": 0.9459016393442623
+          },
+          "glove": {
+            "n": 22,
+            "P@10": 0.09545454545454547
+          },
+          "hat": {
+            "n": 49,
+            "P@10": 0.3040816326530612
+          },
+          "headband, head covering, hair accessory": {
+            "n": 53,
+            "P@10": 0.41886792452830185
+          },
+          "jacket": {
+            "n": 139,
+            "P@10": 0.21079136690647482
+          },
+          "jumpsuit": {
+            "n": 17,
+            "P@10": 0.03529411764705883
+          },
+          "leg warmer": {
+            "n": 12,
+            "P@10": 0.15000000000000002
+          },
+          "pants": {
+            "n": 239,
+            "P@10": 0.5744769874476988
+          },
+          "scarf": {
+            "n": 33,
+            "P@10": 0.0787878787878788
+          },
+          "shirt, blouse": {
+            "n": 72,
+            "P@10": 0.08888888888888889
+          },
+          "shoe": {
+            "n": 946,
+            "P@10": 0.9255813953488372
+          },
+          "shorts": {
+            "n": 66,
+            "P@10": 0.49696969696969706
+          },
+          "skirt": {
+            "n": 104,
+            "P@10": 0.30865384615384617
+          },
+          "sock": {
+            "n": 27,
+            "P@10": 0.1111111111111111
+          },
+          "sweater": {
+            "n": 13,
+            "P@10": 0.015384615384615385
+          },
+          "tie": {
+            "n": 2,
+            "P@10": 0.05
+          },
+          "tights, stockings": {
+            "n": 74,
+            "P@10": 0.4756756756756756
+          },
+          "top, t-shirt, sweatshirt": {
+            "n": 327,
+            "P@10": 0.34311926605504584
+          },
+          "umbrella": {
+            "n": 3,
+            "P@10": 0.0
+          },
+          "vest": {
+            "n": 14,
+            "P@10": 0.05714285714285714
+          },
+          "watch": {
+            "n": 17,
+            "P@10": 0.5529411764705883
+          }
+        },
+        "per_class_k": 10
+      },
+      "search": {
+        "median_ms": 0.32,
+        "mean_ms": 0.341,
+        "p95_ms": 0.407,
+        "gallery_size": 3000
+      }
+    },
+    {
+      "key": "colour_histogram",
+      "display": "Colour histogram (baseline)",
+      "kind": "baseline",
+      "deep_learning": false,
+      "embed_ms_per_image_batched": 2.67,
+      "embed_batch1": {
+        "median_ms": 1.4,
+        "mean_ms": 2.8,
+        "p95_ms": 10.8,
+        "n": 50
+      },
+      "dim": 128,
+      "metrics": {
+        "n_items": 3000,
+        "n_queries": 3000,
+        "n_queries_without_relevant_item": 0,
+        "ks": [
+          1,
+          5,
+          10
+        ],
+        "MRR": 0.455897154227837,
+        "P@1": 0.3413333333333333,
+        "R@1": 0.0014146703649728133,
+        "MAP@1": 0.3413333333333333,
+        "NDCG@1": 0.3413333333333333,
+        "P@5": 0.2442,
+        "R@5": 0.00405430235090025,
+        "MAP@5": 0.18875,
+        "NDCG@5": 0.26184339140714863,
+        "P@10": 0.22513333333333332,
+        "R@10": 0.006715969593781917,
+        "MAP@10": 0.14933522486772488,
+        "NDCG@10": 0.24219919240829482,
+        "chance_precision": 0.14397599199733244,
+        "per_class": {
+          "bag, wallet": {
+            "n": 159,
+            "P@10": 0.06918238993710692
+          },
+          "belt": {
+            "n": 87,
+            "P@10": 0.04597701149425287
+          },
+          "cape": {
+            "n": 4,
+            "P@10": 0.0
+          },
+          "cardigan": {
+            "n": 8,
+            "P@10": 0.0
+          },
+          "coat": {
+            "n": 73,
+            "P@10": 0.0410958904109589
+          },
+          "dress": {
+            "n": 379,
+            "P@10": 0.1799472295514512
+          },
+          "glasses": {
+            "n": 61,
+            "P@10": 0.21967213114754103
+          },
+          "glove": {
+            "n": 22,
+            "P@10": 0.05454545454545456
+          },
+          "hat": {
+            "n": 49,
+            "P@10": 0.0326530612244898
+          },
+          "headband, head covering, hair accessory": {
+            "n": 53,
+            "P@10": 0.033962264150943396
+          },
+          "jacket": {
+            "n": 139,
+            "P@10": 0.07913669064748201
+          },
+          "jumpsuit": {
+            "n": 17,
+            "P@10": 0.0058823529411764705
+          },
+          "leg warmer": {
+            "n": 12,
+            "P@10": 0.10000000000000002
+          },
+          "pants": {
+            "n": 239,
+            "P@10": 0.11841004184100418
+          },
+          "scarf": {
+            "n": 33,
+            "P@10": 0.0030303030303030303
+          },
+          "shirt, blouse": {
+            "n": 72,
+            "P@10": 0.016666666666666666
+          },
+          "shoe": {
+            "n": 946,
+            "P@10": 0.49365750528541225
+          },
+          "shorts": {
+            "n": 66,
+            "P@10": 0.04242424242424242
+          },
+          "skirt": {
+            "n": 104,
+            "P@10": 0.05961538461538461
+          },
+          "sock": {
+            "n": 27,
+            "P@10": 0.07037037037037039
+          },
+          "sweater": {
+            "n": 13,
+            "P@10": 0.007692307692307693
+          },
+          "tie": {
+            "n": 2,
+            "P@10": 0.0
+          },
+          "tights, stockings": {
+            "n": 74,
+            "P@10": 0.14054054054054055
+          },
+          "top, t-shirt, sweatshirt": {
+            "n": 327,
+            "P@10": 0.12293577981651375
+          },
+          "umbrella": {
+            "n": 3,
+            "P@10": 0.0
+          },
+          "vest": {
+            "n": 14,
+            "P@10": 0.028571428571428574
+          },
+          "watch": {
+            "n": 17,
+            "P@10": 0.017647058823529415
+          }
+        },
+        "per_class_k": 10
+      },
+      "search": {
+        "median_ms": 0.068,
+        "mean_ms": 0.069,
+        "p95_ms": 0.072,
+        "gallery_size": 3000
+      }
+    },
+    {
+      "key": "random_chance",
+      "display": "Random vectors (chance)",
+      "kind": "baseline",
+      "deep_learning": false,
+      "embed_ms_per_image_batched": 0.0,
+      "embed_batch1": {
+        "median_ms": 0.0,
+        "mean_ms": 0.0,
+        "p95_ms": 0.0,
+        "n": 50
+      },
+      "dim": 64,
+      "metrics": {
+        "n_items": 3000,
+        "n_queries": 3000,
+        "n_queries_without_relevant_item": 0,
+        "ks": [
+          1,
+          5,
+          10
+        ],
+        "MRR": 0.29327738549447335,
+        "P@1": 0.147,
+        "R@1": 0.00029950766358394123,
+        "MAP@1": 0.147,
+        "NDCG@1": 0.147,
+        "P@5": 0.1502,
+        "R@5": 0.001645915430691995,
+        "MAP@5": 0.08876222222222221,
+        "NDCG@5": 0.14935501813304977,
+        "P@10": 0.14616666666666667,
+        "R@10": 0.0033273254726090885,
+        "MAP@10": 0.06957271164021164,
+        "NDCG@10": 0.1468653488782686,
+        "chance_precision": 0.14397599199733244,
+        "per_class": {
+          "bag, wallet": {
+            "n": 159,
+            "P@10": 0.04654088050314466
+          },
+          "belt": {
+            "n": 87,
+            "P@10": 0.026436781609195405
+          },
+          "cape": {
+            "n": 4,
+            "P@10": 0.0
+          },
+          "cardigan": {
+            "n": 8,
+            "P@10": 0.0
+          },
+          "coat": {
+            "n": 73,
+            "P@10": 0.02054794520547945
+          },
+          "dress": {
+            "n": 379,
+            "P@10": 0.13324538258575197
+          },
+          "glasses": {
+            "n": 61,
+            "P@10": 0.02459016393442623
+          },
+          "glove": {
+            "n": 22,
+            "P@10": 0.009090909090909092
+          },
+          "hat": {
+            "n": 49,
+            "P@10": 0.012244897959183675
+          },
+          "headband, head covering, hair accessory": {
+            "n": 53,
+            "P@10": 0.013207547169811321
+          },
+          "jacket": {
+            "n": 139,
+            "P@10": 0.04964028776978417
+          },
+          "jumpsuit": {
+            "n": 17,
+            "P@10": 0.0
+          },
+          "leg warmer": {
+            "n": 12,
+            "P@10": 0.0
+          },
+          "pants": {
+            "n": 239,
+            "P@10": 0.0794979079497908
+          },
+          "scarf": {
+            "n": 33,
+            "P@10": 0.02121212121212121
+          },
+          "shirt, blouse": {
+            "n": 72,
+            "P@10": 0.023611111111111114
+          },
+          "shoe": {
+            "n": 946,
+            "P@10": 0.321353065539112
+          },
+          "shorts": {
+            "n": 66,
+            "P@10": 0.03333333333333333
+          },
+          "skirt": {
+            "n": 104,
+            "P@10": 0.024999999999999998
+          },
+          "sock": {
+            "n": 27,
+            "P@10": 0.003703703703703704
+          },
+          "sweater": {
+            "n": 13,
+            "P@10": 0.0
+          },
+          "tie": {
+            "n": 2,
+            "P@10": 0.0
+          },
+          "tights, stockings": {
+            "n": 74,
+            "P@10": 0.03783783783783784
+          },
+          "top, t-shirt, sweatshirt": {
+            "n": 327,
+            "P@10": 0.10305810397553515
+          },
+          "umbrella": {
+            "n": 3,
+            "P@10": 0.0
+          },
+          "vest": {
+            "n": 14,
+            "P@10": 0.0071428571428571435
+          },
+          "watch": {
+            "n": 17,
+            "P@10": 0.0
+          }
+        },
+        "per_class_k": 10
+      },
+      "search": {
+        "median_ms": 0.064,
+        "mean_ms": 0.07,
+        "p95_ms": 0.104,
+        "gallery_size": 3000
+      }
+    }
+  ],
+  "environment": {
+    "python": "3.14.7",
+    "numpy": "2.5.5",
+    "opencv": "4.10.0",
+    "torch": "2.15.0+cpu",
+    "open_clip": "4.3.0"
+  },
+  "notes": [
+    "measures whether visually similar garments tend to share a category; it is not a fine-grained fashion-similarity benchmark (style, fit and pattern are not labelled)",
+    "crops come from ground-truth boxes (the app uses detected boxes and masks), padded to a square",
+    "the OpenCLIP and CLIP models are pretrained and were not fine-tuned on fashion data",
+    "the colour-histogram baseline ignores pure white pixels (used as padding); random vectors show chance",
+    "per-class scores with fewer than 30 garments are unreliable; for a class with fewer than 11 garments even a perfect ranking cannot reach P@10 = 1",
+    "embedding time is on this computer's CPU; batch-1 time is what a single query costs"
+  ]
+}

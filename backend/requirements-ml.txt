@@ -1,0 +1,11 @@
+ultralytics>=8.3
+torch
+transformers>=4.44
+peft>=0.12
+sentencepiece
+accelerate
+datasets
+evaluate
+rouge_score
+sacrebleu
+bert_score

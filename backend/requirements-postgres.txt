@@ -1,0 +1,2 @@
+# Only needed if DATABASE_URL points at PostgreSQL/Supabase
+psycopg2-binary>=2.9.10

@@ -1,0 +1,13 @@
+# Lower bounds only, chosen so each package publishes prebuilt wheels for Python 3.12-3.14 on Windows/Linux/macOS.
+# (The old upper pins numpy<2.2 / opencv<4.11 forced source builds on Python 3.14.)
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.6
+python-multipart>=0.0.9
+sqlalchemy>=2.0.43
+bcrypt>=4.2.0
+PyJWT>=2.9.0
+numpy>=2.3.2
+opencv-python-headless>=4.12
+scikit-learn>=1.7.2
+scikit-image>=0.26
+Pillow>=11.3

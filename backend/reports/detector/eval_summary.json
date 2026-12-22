@@ -1,0 +1,597 @@
+{
+  "weights": {
+    "path": "backend\\weights\\best.pt",
+    "size_mb": 6.5,
+    "sha256": "47cc98d0796bf3a5bf622e740a310feb616a2cf76d310f1c2092dbab49cd6d45"
+  },
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "torch": "2.15.0+cpu",
+    "cuda_available": false,
+    "device": "cpu",
+    "ultralytics": "8.4.232"
+  },
+  "dataset": {
+    "manifest": {
+      "script_version": "1.0",
+      "created_utc": "2026-12-16T11:39:46Z",
+      "seed": 42,
+      "classes": [
+        "shirt, blouse",
+        "top, t-shirt, sweatshirt",
+        "sweater",
+        "cardigan",
+        "jacket",
+        "vest",
+        "pants",
+        "shorts",
+        "skirt",
+        "coat",
+        "dress",
+        "jumpsuit",
+        "cape",
+        "glasses",
+        "hat",
+        "headband, head covering, hair accessory",
+        "tie",
+        "glove",
+        "watch",
+        "belt",
+        "leg warmer",
+        "tights, stockings",
+        "sock",
+        "shoe",
+        "bag, wallet",
+        "scarf",
+        "umbrella"
+      ],
+      "images": {
+        "train": 43235,
+        "val": 1157,
+        "test": 2000
+      },
+      "boxes": {
+        "train": 154491,
+        "val": 4686,
+        "test": 7114
+      },
+      "class_counts": {
+        "train": {
+          "shoe": 43985,
+          "dress": 17767,
+          "sweater": 1434,
+          "glasses": 4574,
+          "shorts": 2561,
+          "sock": 2453,
+          "shirt, blouse": 5863,
+          "watch": 3196,
+          "jacket": 7448,
+          "pants": 11803,
+          "top, t-shirt, sweatshirt": 15668,
+          "vest": 684,
+          "glove": 1330,
+          "belt": 6495,
+          "tights, stockings": 4071,
+          "bag, wallet": 6790,
+          "headband, head covering, hair accessory": 3284,
+          "coat": 2947,
+          "scarf": 1286,
+          "jumpsuit": 872,
+          "hat": 2388,
+          "skirt": 4795,
+          "cape": 141,
+          "cardigan": 1040,
+          "tie": 1383,
+          "umbrella": 127,
+          "leg warmer": 106
+        },
+        "val": {
+          "belt": 164,
+          "glasses": 130,
+          "jacket": 182,
+          "shirt, blouse": 102,
+          "bag, wallet": 214,
+          "dress": 508,
+          "shoe": 1566,
+          "pants": 314,
+          "top, t-shirt, sweatshirt": 476,
+          "shorts": 106,
+          "coat": 104,
+          "hat": 74,
+          "headband, head covering, hair accessory": 109,
+          "glove": 31,
+          "sock": 87,
+          "tights, stockings": 122,
+          "skirt": 162,
+          "cape": 5,
+          "umbrella": 5,
+          "watch": 84,
+          "jumpsuit": 21,
+          "vest": 22,
+          "scarf": 48,
+          "cardigan": 12,
+          "tie": 3,
+          "sweater": 21,
+          "leg warmer": 14
+        },
+        "test": {
+          "shirt, blouse": 275,
+          "tie": 70,
+          "shorts": 135,
+          "shoe": 2057,
+          "bag, wallet": 317,
+          "glasses": 213,
+          "belt": 305,
+          "sock": 110,
+          "jacket": 340,
+          "dress": 825,
+          "skirt": 207,
+          "pants": 539,
+          "jumpsuit": 42,
+          "top, t-shirt, sweatshirt": 720,
+          "watch": 152,
+          "headband, head covering, hair accessory": 150,
+          "coat": 123,
+          "cape": 10,
+          "tights, stockings": 190,
+          "glove": 39,
+          "hat": 90,
+          "cardigan": 55,
+          "scarf": 62,
+          "sweater": 51,
+          "vest": 30,
+          "leg warmer": 6,
+          "umbrella": 1
+        }
+      },
+      "dropped": {
+        "part_class_annotation": 174434,
+        "image_without_valid_boxes": 1,
+        "degenerate_box": 5,
+        "duplicate_image": 388
+      },
+      "source_files": {
+        "train": {
+          "name": "instances_attributes_train2020.json",
+          "sha256": "f6af94fb8712bd8170a49c857e842e1227e6806c4f33f32340db0c849133e006"
+        },
+        "val": {
+          "name": "instances_attributes_val2020.json",
+          "sha256": "f831f415edad12d52acde8b138fe7ebd1592b57bf0dcd6a3b63ba8cabd208223"
+        }
+      },
+      "split_policy": "official val -> val; seeded hold-out from official train -> test; remainder -> train. Duplicates removed by 64-bit dHash (official val has priority).",
+      "licence_note": "Annotations and ontology: CC BY 4.0 (Jia et al., ECCV 2020). Images are not owned by Fashionpedia and remain under the terms of their original sources; use is the user's responsibility.",
+      "limit": 0
+    },
+    "manifest_sha256": "ada33c1a67f925adcdc1410490e0c81bff4e73b0934d6c41adc28272acd53935"
+  },
+  "evaluation": {
+    "val": {
+      "precision": 0.6853505824551697,
+      "recall": 0.5442686710580922,
+      "mAP50": 0.5840477270107618,
+      "mAP50_95": 0.45136828662266076,
+      "f1_from_mean_p_r": 0.6067160214936265,
+      "per_class_mAP50_95": {
+        "shirt, blouse": 0.39826908042614784,
+        "top, t-shirt, sweatshirt": 0.6166244612879589,
+        "sweater": 0.30181472246945956,
+        "cardigan": 0.1938806170450428,
+        "jacket": 0.7010268426406572,
+        "vest": 0.2575239943683677,
+        "pants": 0.8048321318718272,
+        "shorts": 0.6711390387662524,
+        "skirt": 0.6673899674798857,
+        "coat": 0.693548415163136,
+        "dress": 0.827908628979262,
+        "jumpsuit": 0.3077691010918809,
+        "cape": 0.3471900770639721,
+        "glasses": 0.5753812840045001,
+        "hat": 0.6541607949944421,
+        "headband, head covering, hair accessory": 0.18585407408616175,
+        "tie": 0.7666666666666667,
+        "glove": 0.2851830758641832,
+        "watch": 0.19747619608394731,
+        "belt": 0.22473852284215406,
+        "leg warmer": 0.05389501577829827,
+        "tights, stockings": 0.48388650937489774,
+        "sock": 0.16945205636492833,
+        "shoe": 0.6480099950905643,
+        "bag, wallet": 0.4186912992084516,
+        "scarf": 0.18710641732354447,
+        "umbrella": 0.5475247524752475
+      },
+      "speed_ms_per_image_on_training_device": {
+        "preprocess": 1.1055291270969603,
+        "inference": 79.47337372517177,
+        "loss": 0.0003579947982762611,
+        "postprocess": 2.0695197061525277
+      },
+      "per_class": [
+        {
+          "class": "shoe",
+          "instances": 1566,
+          "mAP50_95": 0.648,
+          "reliable": true
+        },
+        {
+          "class": "dress",
+          "instances": 508,
+          "mAP50_95": 0.8279,
+          "reliable": true
+        },
+        {
+          "class": "top, t-shirt, sweatshirt",
+          "instances": 476,
+          "mAP50_95": 0.6166,
+          "reliable": true
+        },
+        {
+          "class": "pants",
+          "instances": 314,
+          "mAP50_95": 0.8048,
+          "reliable": true
+        },
+        {
+          "class": "bag, wallet",
+          "instances": 214,
+          "mAP50_95": 0.4187,
+          "reliable": true
+        },
+        {
+          "class": "jacket",
+          "instances": 182,
+          "mAP50_95": 0.701,
+          "reliable": true
+        },
+        {
+          "class": "belt",
+          "instances": 164,
+          "mAP50_95": 0.2247,
+          "reliable": true
+        },
+        {
+          "class": "skirt",
+          "instances": 162,
+          "mAP50_95": 0.6674,
+          "reliable": true
+        },
+        {
+          "class": "glasses",
+          "instances": 130,
+          "mAP50_95": 0.5754,
+          "reliable": true
+        },
+        {
+          "class": "tights, stockings",
+          "instances": 122,
+          "mAP50_95": 0.4839,
+          "reliable": true
+        },
+        {
+          "class": "headband, head covering, hair accessory",
+          "instances": 109,
+          "mAP50_95": 0.1859,
+          "reliable": true
+        },
+        {
+          "class": "shorts",
+          "instances": 106,
+          "mAP50_95": 0.6711,
+          "reliable": true
+        },
+        {
+          "class": "coat",
+          "instances": 104,
+          "mAP50_95": 0.6935,
+          "reliable": true
+        },
+        {
+          "class": "shirt, blouse",
+          "instances": 102,
+          "mAP50_95": 0.3983,
+          "reliable": true
+        },
+        {
+          "class": "sock",
+          "instances": 87,
+          "mAP50_95": 0.1695,
+          "reliable": true
+        },
+        {
+          "class": "watch",
+          "instances": 84,
+          "mAP50_95": 0.1975,
+          "reliable": true
+        },
+        {
+          "class": "hat",
+          "instances": 74,
+          "mAP50_95": 0.6542,
+          "reliable": true
+        },
+        {
+          "class": "scarf",
+          "instances": 48,
+          "mAP50_95": 0.1871,
+          "reliable": true
+        },
+        {
+          "class": "glove",
+          "instances": 31,
+          "mAP50_95": 0.2852,
+          "reliable": true
+        },
+        {
+          "class": "vest",
+          "instances": 22,
+          "mAP50_95": 0.2575,
+          "reliable": false
+        },
+        {
+          "class": "sweater",
+          "instances": 21,
+          "mAP50_95": 0.3018,
+          "reliable": false
+        },
+        {
+          "class": "jumpsuit",
+          "instances": 21,
+          "mAP50_95": 0.3078,
+          "reliable": false
+        },
+        {
+          "class": "leg warmer",
+          "instances": 14,
+          "mAP50_95": 0.0539,
+          "reliable": false
+        },
+        {
+          "class": "cardigan",
+          "instances": 12,
+          "mAP50_95": 0.1939,
+          "reliable": false
+        },
+        {
+          "class": "cape",
+          "instances": 5,
+          "mAP50_95": 0.3472,
+          "reliable": false
+        },
+        {
+          "class": "umbrella",
+          "instances": 5,
+          "mAP50_95": 0.5475,
+          "reliable": false
+        },
+        {
+          "class": "tie",
+          "instances": 3,
+          "mAP50_95": 0.7667,
+          "reliable": false
+        }
+      ]
+    },
+    "test": {
+      "precision": 0.6296189170130911,
+      "recall": 0.5666216672491475,
+      "mAP50": 0.5873351464107189,
+      "mAP50_95": 0.4624897812829275,
+      "f1_from_mean_p_r": 0.5964614897421884,
+      "per_class_mAP50_95": {
+        "shirt, blouse": 0.5131761462581501,
+        "top, t-shirt, sweatshirt": 0.6534322171038978,
+        "sweater": 0.463867934012288,
+        "cardigan": 0.5072037770993792,
+        "jacket": 0.7895762993352922,
+        "vest": 0.09180103961547223,
+        "pants": 0.8493722133083027,
+        "shorts": 0.6840603296007269,
+        "skirt": 0.6897936205565699,
+        "coat": 0.653479891924218,
+        "dress": 0.8567871552831763,
+        "jumpsuit": 0.50284577338859,
+        "cape": 0.34325302857140566,
+        "glasses": 0.5577217436017842,
+        "hat": 0.7040382509691767,
+        "headband, head covering, hair accessory": 0.15014357071909723,
+        "tie": 0.41644640670495764,
+        "glove": 0.4550806327962892,
+        "watch": 0.3089852446367902,
+        "belt": 0.27979465468025355,
+        "leg warmer": 0.031129310048354904,
+        "tights, stockings": 0.4972631075469165,
+        "sock": 0.11836059332745119,
+        "shoe": 0.6793122224151915,
+        "bag, wallet": 0.4302768390628522,
+        "scarf": 0.23569776774813297,
+        "umbrella": 0.024324324324324333
+      },
+      "speed_ms_per_image_on_training_device": {
+        "preprocess": 0.927378249951289,
+        "inference": 70.10011289990507,
+        "loss": 0.0003302000695839524,
+        "postprocess": 1.4367175998340826
+      },
+      "per_class": [
+        {
+          "class": "shoe",
+          "instances": 2057,
+          "mAP50_95": 0.6793,
+          "reliable": true
+        },
+        {
+          "class": "dress",
+          "instances": 825,
+          "mAP50_95": 0.8568,
+          "reliable": true
+        },
+        {
+          "class": "top, t-shirt, sweatshirt",
+          "instances": 720,
+          "mAP50_95": 0.6534,
+          "reliable": true
+        },
+        {
+          "class": "pants",
+          "instances": 539,
+          "mAP50_95": 0.8494,
+          "reliable": true
+        },
+        {
+          "class": "jacket",
+          "instances": 340,
+          "mAP50_95": 0.7896,
+          "reliable": true
+        },
+        {
+          "class": "bag, wallet",
+          "instances": 317,
+          "mAP50_95": 0.4303,
+          "reliable": true
+        },
+        {
+          "class": "belt",
+          "instances": 305,
+          "mAP50_95": 0.2798,
+          "reliable": true
+        },
+        {
+          "class": "shirt, blouse",
+          "instances": 275,
+          "mAP50_95": 0.5132,
+          "reliable": true
+        },
+        {
+          "class": "glasses",
+          "instances": 213,
+          "mAP50_95": 0.5577,
+          "reliable": true
+        },
+        {
+          "class": "skirt",
+          "instances": 207,
+          "mAP50_95": 0.6898,
+          "reliable": true
+        },
+        {
+          "class": "tights, stockings",
+          "instances": 190,
+          "mAP50_95": 0.4973,
+          "reliable": true
+        },
+        {
+          "class": "watch",
+          "instances": 152,
+          "mAP50_95": 0.309,
+          "reliable": true
+        },
+        {
+          "class": "headband, head covering, hair accessory",
+          "instances": 150,
+          "mAP50_95": 0.1501,
+          "reliable": true
+        },
+        {
+          "class": "shorts",
+          "instances": 135,
+          "mAP50_95": 0.6841,
+          "reliable": true
+        },
+        {
+          "class": "coat",
+          "instances": 123,
+          "mAP50_95": 0.6535,
+          "reliable": true
+        },
+        {
+          "class": "sock",
+          "instances": 110,
+          "mAP50_95": 0.1184,
+          "reliable": true
+        },
+        {
+          "class": "hat",
+          "instances": 90,
+          "mAP50_95": 0.704,
+          "reliable": true
+        },
+        {
+          "class": "tie",
+          "instances": 70,
+          "mAP50_95": 0.4164,
+          "reliable": true
+        },
+        {
+          "class": "scarf",
+          "instances": 62,
+          "mAP50_95": 0.2357,
+          "reliable": true
+        },
+        {
+          "class": "cardigan",
+          "instances": 55,
+          "mAP50_95": 0.5072,
+          "reliable": true
+        },
+        {
+          "class": "sweater",
+          "instances": 51,
+          "mAP50_95": 0.4639,
+          "reliable": true
+        },
+        {
+          "class": "jumpsuit",
+          "instances": 42,
+          "mAP50_95": 0.5028,
+          "reliable": true
+        },
+        {
+          "class": "glove",
+          "instances": 39,
+          "mAP50_95": 0.4551,
+          "reliable": true
+        },
+        {
+          "class": "vest",
+          "instances": 30,
+          "mAP50_95": 0.0918,
+          "reliable": true
+        },
+        {
+          "class": "cape",
+          "instances": 10,
+          "mAP50_95": 0.3433,
+          "reliable": false
+        },
+        {
+          "class": "leg warmer",
+          "instances": 6,
+          "mAP50_95": 0.0311,
+          "reliable": false
+        },
+        {
+          "class": "umbrella",
+          "instances": 1,
+          "mAP50_95": 0.0243,
+          "reliable": false
+        }
+      ]
+    }
+  },
+  "cpu_latency_batch1_end_to_end": {
+    "n_images": 100,
+    "mean_ms": 78.4,
+    "median_ms": 69.25,
+    "p95_ms": 142.61,
+    "max_ms": 167.23,
+    "fps_from_median": 14.44
+  },
+  "notes": [
+    "val was also used by Ultralytics to pick best.pt during training, so val is slightly optimistic; test is a held-out split the training never saw",
+    "per-class scores for classes with < 30 examples in the split are unreliable",
+    "latency = Ultralytics preprocess + inference + NMS on one image at a time on this CPU, image already decoded; it excludes the StyleLens colour and text stages"
+  ]
+}

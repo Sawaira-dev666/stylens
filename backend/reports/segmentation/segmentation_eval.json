@@ -1,0 +1,234 @@
+{
+  "method": "GrabCut inside the box (classical, not deep learning)",
+  "dataset": "Fashionpedia official validation split, seeded random sample of images",
+  "n_images_sampled": 300,
+  "n_instances": 1043,
+  "seed": 42,
+  "image_size": 512,
+  "parameters": {
+    "max_side": 192,
+    "iterations": 3,
+    "margin": 0.05,
+    "min_fill": 0.08,
+    "max_fill": 0.97,
+    "min_box_px": 16
+  },
+  "skipped": {
+    "box_smaller_than_16px": 125,
+    "no_polygon_mask": 44
+  },
+  "environment": {
+    "opencv": "4.10.0",
+    "python": "3.14.7"
+  },
+  "notes": [
+    "ground-truth boxes are the input, so the score isolates mask quality from detection; with the detector's own boxes (looser, sometimes missing) real results would be lower",
+    "GrabCut settings were fixed before this evaluation and not tuned on it",
+    "the ground truth is Fashionpedia's polygon masks (holes are not represented)",
+    "pixel accuracy is measured inside the box only; over the whole image background would dominate it",
+    "per-class scores with fewer than 30 instances are unreliable",
+    "when GrabCut fails its sanity check the mask is the plain box, and those cases are included in the GrabCut score"
+  ],
+  "grabcut": {
+    "mean_iou": 0.6403,
+    "median_iou": 0.6848,
+    "mean_dice": 0.7489,
+    "mean_precision": 0.7229,
+    "mean_recall": 0.8738,
+    "mean_pixel_accuracy_in_box": 0.7159,
+    "share_iou_ge_0_5": 0.7095
+  },
+  "box_baseline": {
+    "mean_iou": 0.5397,
+    "median_iou": 0.5588,
+    "mean_dice": 0.6822,
+    "mean_precision": 0.5434,
+    "mean_recall": 0.9875,
+    "mean_pixel_accuracy_in_box": 0.5496,
+    "share_iou_ge_0_5": 0.6079
+  },
+  "per_class": [
+    {
+      "class": "shoe",
+      "instances": 312,
+      "grabcut_iou": 0.5353,
+      "box_iou": 0.5153,
+      "reliable": true
+    },
+    {
+      "class": "dress",
+      "instances": 144,
+      "grabcut_iou": 0.7837,
+      "box_iou": 0.5923,
+      "reliable": true
+    },
+    {
+      "class": "top, t-shirt, sweatshirt",
+      "instances": 114,
+      "grabcut_iou": 0.7082,
+      "box_iou": 0.5383,
+      "reliable": true
+    },
+    {
+      "class": "pants",
+      "instances": 93,
+      "grabcut_iou": 0.7777,
+      "box_iou": 0.5951,
+      "reliable": true
+    },
+    {
+      "class": "jacket",
+      "instances": 53,
+      "grabcut_iou": 0.6537,
+      "box_iou": 0.5193,
+      "reliable": true
+    },
+    {
+      "class": "bag, wallet",
+      "instances": 50,
+      "grabcut_iou": 0.5269,
+      "box_iou": 0.4369,
+      "reliable": true
+    },
+    {
+      "class": "belt",
+      "instances": 39,
+      "grabcut_iou": 0.4825,
+      "box_iou": 0.4411,
+      "reliable": true
+    },
+    {
+      "class": "shirt, blouse",
+      "instances": 30,
+      "grabcut_iou": 0.6257,
+      "box_iou": 0.4635,
+      "reliable": true
+    },
+    {
+      "class": "skirt",
+      "instances": 27,
+      "grabcut_iou": 0.8796,
+      "box_iou": 0.7283,
+      "reliable": false
+    },
+    {
+      "class": "tights, stockings",
+      "instances": 26,
+      "grabcut_iou": 0.7199,
+      "box_iou": 0.6082,
+      "reliable": false
+    },
+    {
+      "class": "shorts",
+      "instances": 25,
+      "grabcut_iou": 0.6883,
+      "box_iou": 0.5401,
+      "reliable": false
+    },
+    {
+      "class": "coat",
+      "instances": 24,
+      "grabcut_iou": 0.6482,
+      "box_iou": 0.5317,
+      "reliable": false
+    },
+    {
+      "class": "glasses",
+      "instances": 22,
+      "grabcut_iou": 0.6183,
+      "box_iou": 0.6219,
+      "reliable": false
+    },
+    {
+      "class": "hat",
+      "instances": 19,
+      "grabcut_iou": 0.5306,
+      "box_iou": 0.4833,
+      "reliable": false
+    },
+    {
+      "class": "headband, head covering, hair accessory",
+      "instances": 15,
+      "grabcut_iou": 0.5429,
+      "box_iou": 0.5077,
+      "reliable": false
+    },
+    {
+      "class": "scarf",
+      "instances": 11,
+      "grabcut_iou": 0.5067,
+      "box_iou": 0.4389,
+      "reliable": false
+    },
+    {
+      "class": "glove",
+      "instances": 7,
+      "grabcut_iou": 0.5862,
+      "box_iou": 0.5736,
+      "reliable": false
+    },
+    {
+      "class": "jumpsuit",
+      "instances": 6,
+      "grabcut_iou": 0.6976,
+      "box_iou": 0.6161,
+      "reliable": false
+    },
+    {
+      "class": "sock",
+      "instances": 6,
+      "grabcut_iou": 0.637,
+      "box_iou": 0.6304,
+      "reliable": false
+    },
+    {
+      "class": "sweater",
+      "instances": 5,
+      "grabcut_iou": 0.6334,
+      "box_iou": 0.4962,
+      "reliable": false
+    },
+    {
+      "class": "watch",
+      "instances": 5,
+      "grabcut_iou": 0.6121,
+      "box_iou": 0.5762,
+      "reliable": false
+    },
+    {
+      "class": "leg warmer",
+      "instances": 4,
+      "grabcut_iou": 0.3956,
+      "box_iou": 0.6202,
+      "reliable": false
+    },
+    {
+      "class": "vest",
+      "instances": 3,
+      "grabcut_iou": 0.6593,
+      "box_iou": 0.565,
+      "reliable": false
+    },
+    {
+      "class": "cape",
+      "instances": 2,
+      "grabcut_iou": 0.7059,
+      "box_iou": 0.6377,
+      "reliable": false
+    },
+    {
+      "class": "cardigan",
+      "instances": 1,
+      "grabcut_iou": 0.3975,
+      "box_iou": 0.3406,
+      "reliable": false
+    }
+  ],
+  "fallback_rate": 0.3231,
+  "win_rate_vs_box": 0.5791,
+  "latency_ms_per_mask": {
+    "median": 80.2,
+    "mean": 147.5,
+    "p95": 532.6
+  }
+}
